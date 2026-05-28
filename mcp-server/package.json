@@ -1,0 +1,25 @@
+{
+  "name": "intentpulse-mcp-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone MCP server exposing IntentPulse purchase-intent scoring as a callable tool.",
+  "main": "index.ts",
+  "scripts": {
+    "start": "ts-node index.ts",
+    "dev": "ts-node index.ts",
+    "test:tool": "ts-node test-tool.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "groq-sdk": "^1.2.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
